@@ -3,6 +3,8 @@
 
 I work with Python and SQL to clean data, test assumptions, and build dashboards that help people make decisions. My projects cover India’s data analyst job market, café sales analytics, and crop health classification.
 
+[LinkedIn](https://www.linkedin.com/in/sayak-roy-759493323/) · [Email me](mailto:sayakroy04@gmail.com)
+
 ## Featured projects
 
 | Project | What you can explore | Links |
